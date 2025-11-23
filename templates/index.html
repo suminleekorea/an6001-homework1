@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <h2>DBS Share Price Prediction</h2>
+        <p>Enter the USD/SGD exchange rate:</p>
+
+        <form action="/prediction" method="post">
+            <input type="number" step="0.0001" name="q" class="input-box" required>
+            <input type="submit" value="Predict" class="btn">
+        </form>
+    </div>
+</body>
+</html>
